@@ -157,3 +157,6 @@ s { color: var(--muted); }
   cursor: pointer;
 }
 .bib .copy:hover { background: #eaf0f8; }
+.fold-sm { margin-top: 4px; }
+.fold-sm > summary { font-size: 16px; }
+.fold-sm[open] > summary { margin-bottom: 0; }
