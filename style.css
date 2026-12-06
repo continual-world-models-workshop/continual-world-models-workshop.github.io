@@ -119,6 +119,7 @@ s { color: var(--muted); }
 .talks li { margin-bottom: 8px; }
 .talks li:last-child { margin-bottom: 0; }
 .talks .authors { display: block; color: var(--muted); font-size: 16px; }
+.talks .rec { display: block; font-size: 16px; color: #b4532a; }
 .talks .time { display: block; color: var(--muted); font-size: 16px; font-variant-numeric: tabular-nums; }
 #spotlights h3:first-child { margin-top: 0; }
 #spotlights .talks { margin-top: 6px; }
